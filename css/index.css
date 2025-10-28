@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Montserrat, Verdana, Tahoma, sans-serif;
+  height: 100vh;
+}
+
+/* Estilos Menú*/
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  transition: 0.9s;
+  padding-top: 60px;
+  font-family: Verdana, Tahoma, sans-serif;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+.menu {
+  position: fixed;
+  width: 100%;
+}
+
+header {
+  color:  white;
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  min-height: 10%;
+  align-items: center;
+}
+
+/*Main*/
+main {
+  border: 1px solid darkblue;
+  background-color: darkcyan;
+  color: azure;
+  min-height: 80%;
+}
+
+/*Footer*/
+footer {
+  border: 1px solid black;
+  background-color: black;
+  color: azure; 
+  min-height: 10%; 
+}
+
+/* Media Queries*/
+
+@media (360px <= width <= 768px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+  
